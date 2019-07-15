@@ -1,6 +1,6 @@
 Make an f1 micro with 50 GB of disk space (specify this on the OS page) running Centos 7.  Allow http and https traffic.
 
-
+```
 Sudo su to root
 yum install phpmyadmin mysql httpd php mariadb-server
 systemctl enable mariadb
@@ -15,3 +15,4 @@ sed -i 's/Allow from 127.0.0.1/Allow from All/' /etc/httpd/conf.d/phpMyAdmin.con
 sed -i 's/ Allow from ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
 vim  /etc/phpMyAdmin/config.inc.php
 mysqladmin -u root password 'password'
+```
