@@ -1,4 +1,6 @@
-Make an f1 micro with 50 GB of disk space (specify this on the OS page) running Centos 7.  Allow http and https traffic.
+   * Create an f1 micro with 50 GB of disk space (specify this on the OS page)
+   * The server should be running Centos 7
+   * Allow http and https traffic.
 
 ```
 Sudo su to root
