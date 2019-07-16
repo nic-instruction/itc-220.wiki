@@ -16,6 +16,8 @@ sed -i 's/Require ip 127.0.0.1/Require all granted/' /etc/httpd/conf.d/phpMyAdmi
 sed -i 's/Allow from 127.0.0.1/Allow from All/' /etc/httpd/conf.d/phpMyAdmin.conf
 sed -i '/Allow from ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
 sed -i '/Require ip ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
-vim  /etc/phpMyAdmin/config.inc.php
 mysqladmin -u root password 'password'
+
 ```
+
+Note: most tutorials ask you to `vim  /etc/phpMyAdmin/config.inc.php` for login credentials, but the default is to leave them blank and set the mysql password manually.
