@@ -3,7 +3,7 @@
    * Allow http and https traffic.
 
 ```
-sudo su to root
+sudo su
 yum install phpmyadmin mysql httpd php mariadb-server
 systemctl enable mariadb
 systemctl enable httpd
