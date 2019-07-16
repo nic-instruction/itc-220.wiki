@@ -14,6 +14,7 @@ sed -i 's/Require ip 127.0.0.1/Require all granted/' /etc/httpd/conf.d/phpMyAdmi
 sed -i 's/Allow from 127.0.0.1/Allow from All/' /etc/httpd/conf.d/phpMyAdmin.conf
 sed -i '/Allow from ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
 sed -i '/Require ip ::1/d' /etc/httpd/conf.d/phpMyAdmin.conf
+systemctl restart httpd
 mysqladmin -u root password 'password'
 
 ```
