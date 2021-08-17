@@ -1,4 +1,4 @@
-   * Begin by spinning up an f1 micro with Centos 7 as the boot disk. 
+   * Begin by spinning up an e2 micro with Centos 7 as the boot disk. 
 
    * Open an ssh connection and `sudo su` to gain rootly powers
    * Then copy and paste all these lines at once onto the command line to add the MongoDB repository to our machine:
