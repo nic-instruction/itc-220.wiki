@@ -14,7 +14,7 @@ gpgkey=https://www.mongodb.org/static/pgp/server-6.0.asc" > /etc/yum.repos.d/mon
    * Next, install MongoDB using the command `yum -y install mongodb-org`
    * Start MongoDB by typing `systemctl start mongod`
    * Look at the status of MongoDB using this command `systemctl status mongod` to make sure it is running (if you see processes it is running)
-   * Then we can log into the shell using the command `mongo`
+   * Then we can log into the shell using the command `mongosh`
    * Congratulations!  You've just installed and logged into your first MongoDB server!
 
 For the rest of the EC assignment we'll be using the tutorial posted here: [https://docs.mongodb.com/getting-started/shell/introduction/](https://docs.mongodb.com/getting-started/shell/introduction/)
