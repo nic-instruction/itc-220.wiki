@@ -3,12 +3,12 @@
    * Open an ssh connection and `sudo su` to gain rootly powers
    * Then copy and paste all these lines at once onto the command line to add the MongoDB repository to our machine:
 ```
-[mongodb-org-6.0]
+echo "[mongodb-org-6.0]
 name=MongoDB Repository
 baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/6.0/x86_64/
 gpgcheck=1
 enabled=1
-gpgkey=https://www.mongodb.org/static/pgp/server-6.0.asc > /etc/yum.repos.d/mongodb-org-6.0.repo
+gpgkey=https://www.mongodb.org/static/pgp/server-6.0.asc" > /etc/yum.repos.d/mongodb-org-6.0.repo
 ```
    * Then do a `yum repolist`.  You should see MongoDB in your repository list
    * Next, install MongoDB using the command `yum -y install mongodb-org`
