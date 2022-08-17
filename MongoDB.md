@@ -17,5 +17,5 @@ gpgkey=https://www.mongodb.org/static/pgp/server-6.0.asc" > /etc/yum.repos.d/mon
    * Then we can log into the shell using the command `mongosh`
    * Congratulations!  You've just installed and logged into your first MongoDB server!
 
-For the rest of the EC assignment we'll be using the tutorial posted here: [https://www.mongodb.com/docs/manual/core/databases-and-collections/](https://www.mongodb.com/docs/manual/core/databases-and-collections/)
+For the rest of the EC assignment we'll be using the tutorial posted here: [https://www.mongodb.com/docs/manual/crud/](https://www.mongodb.com/docs/manual/crud/)
 
