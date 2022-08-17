@@ -20,3 +20,5 @@ gpgkey=https://www.mongodb.org/static/pgp/server-6.0.asc" > /etc/yum.repos.d/mon
 For the rest of the EC assignment we'll be using the tutorial posted here: [https://www.mongodb.com/docs/manual/crud/](https://www.mongodb.com/docs/manual/crud/)
 
 reference: [https://www.w3schools.com/nodejs/nodejs_mongodb_find.asp](https://www.w3schools.com/nodejs/nodejs_mongodb_find.asp)
+
+reference: [https://www.w3resource.com/mongodb/mongodb-query-modifiers.php](https://www.w3resource.com/mongodb/mongodb-query-modifiers.php)
